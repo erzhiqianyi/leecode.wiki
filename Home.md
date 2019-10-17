@@ -9,5 +9,5 @@ LeetCode算法java实现。
 
 ## Index 
 |编号|题目|难度|解答|
-|--|--|--|--|--|
+|--|--|--|--|
 |724|Find Pivot Index|简单|[Pivot Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PivotIndex.java)|
