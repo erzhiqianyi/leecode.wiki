@@ -1,5 +1,6 @@
-## 数组和字符串
+# 数组和字符串
 
+## 数组
 ### 数组简介
 是由相同类型的元素（element）的集合所组成的数据结构，分配一块连续的内存来存储。利用元素的索引（index）可以计算出该元素对应的存储地址。
 
@@ -42,3 +43,112 @@
 - fill(填充数据)
 - copyOf(复制)
 - equals(判断是否相等)
+
+### 动态数组
+数组大小固定，动态数组大小可变，java中ArrayList是动态数组。
+ArrayList内部基于数组实现，初始化时可以指定大小，或者使用默认大小。
+```java
+    /**
+     * Shared empty array instance used for default sized empty instances. We
+     * distinguish this from EMPTY_ELEMENTDATA to know how much to inflate when
+     * first element is added.
+     */
+    private static final Object[] DEFAULTCAPACITY_EMPTY_ELEMENTDATA = {};
+
+ 
+  /**
+     * Constructs an empty list with an initial capacity of ten.
+     */
+    public ArrayList() {
+        this.elementData = DEFAULTCAPACITY_EMPTY_ELEMENTDATA;
+    }
+```
+容量不够时，会先进行扩容，再添加数据。
+```java
+    /**
+     * Appends the specified element to the end of this list.
+     *
+     * @param e element to be appended to this list
+     * @return <tt>true</tt> (as specified by {@link Collection#add})
+     */
+    public boolean add(E e) {
+        ensureCapacityInternal(size + 1);  // Increments modCount!!
+        elementData[size++] = e;
+        return true;
+    }
+
+        /**
+     * Increases the capacity to ensure that it can hold at least the
+     * number of elements specified by the minimum capacity argument.
+     *
+     * @param minCapacity the desired minimum capacity
+     */
+    private void grow(int minCapacity) {
+        // overflow-conscious code
+        int oldCapacity = elementData.length;
+        int newCapacity = oldCapacity + (oldCapacity >> 1);
+        if (newCapacity - minCapacity < 0)
+            newCapacity = minCapacity;
+        if (newCapacity - MAX_ARRAY_SIZE > 0)
+            newCapacity = hugeCapacity(minCapacity);
+        // minCapacity is usually close to size, so this is a win:
+        elementData = Arrays.copyOf(elementData, newCapacity);
+    }
+
+```
+
+### 724寻找数组的中心索引
+- 问题
+给定一个整数类型的数组 nums，请编写一个能够返回数组“中心索引”的方法。
+
+数组"中心索引"定义：数组中心索引的左侧所有元素相加的和等于右侧所有元素相加的和。
+
+如果数组不存在中心索引，返回 -1。如果数组有多个中心索引，返回最靠近左边的那一个。
+- 用例
+```js
+输入: 
+nums = [1, 7, 3, 6, 5, 6]
+输出: 3
+解释: 
+索引3 (nums[3] = 6) 的左侧数之和(1 + 7 + 3 = 11)，与右侧数之和(5 + 6 = 11)相等。
+同时, 3 也是第一个符合要求的中心索引。
+```
+
+```js
+输入: 
+nums = [1, 2, 3]
+输出: -1
+解释: 
+数组中不存在满足此条件的中心索引。
+```
+
+- 思路
+左边元素总和+右边元素总和=总和-当前位置元素值。
+数组中要减少循环次数，使用中间变量存储相应数据状态。
+- 解答
+```java
+    public int pivotIndex(int[] nums) {
+        int sum = 0;
+        int length = nums.length;
+        for (int i = 0; i < length; i++) {
+            sum = sum + nums[i];
+        }
+
+        int left = 0;
+        for (int i = 0; i < length; i++) {
+            if (i == 0) {
+                left = 0;
+            } else {
+                left = left + nums[i - 1];
+            }
+            int current = nums[i];
+            int total = sum - current;
+            int right = total - left;
+            if (left == right) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+```
