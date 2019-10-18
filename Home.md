@@ -8,8 +8,8 @@ LeetCode算法java实现。
 ### [1. Array and String(数组和字符串)](ArrayAndString)
 
 ## Index 
-|编号|题目|难度|解答|
-|--|--|--|--|
-|66|Plus One|简单|[Plus One](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PlusOne.java)|
-|724|Find Pivot Index|简单|[Pivot Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PivotIndex.java)|
-|747|Largest Number At Least Twice of Others|简单|[Dominant Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/DominantIndex.java)|
+|编号|题目|难度|提交时间|解答|
+|--|--|--|--|--|
+|66|Plus One|简单|2019-10-18|[Plus One](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PlusOne.java)|
+|724|Find Pivot Index|简单|2019-10-17|[Pivot Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PivotIndex.java)|
+|747|Largest Number At Least Twice of Others|简单|2019-10-18|[Dominant Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/DominantIndex.java)|
