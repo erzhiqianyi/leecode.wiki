@@ -207,3 +207,64 @@ nums = [1, 2, 3, 4]
     }
 ```
 
+### [66]加一
+- 问题
+给定一个非空整形数组 nums，数组连起来可以表示成一个非负整数,将这个非负整数加1,然后以数组的形式返回.
+- 用例
+```js
+输入: 
+nums = [1,2,3]
+输出: [1,2,4]
+解释:
+数组表示的整数为 123, 123+1 = 124,所以返回 [1,2,4]
+```
+
+```js
+输入: 
+nums = [4, 3, 1, 1]
+输出: [4,3,2,2]
+解释: 
+数组表示的整数为 4311,4311+1 = 4322,所以返回 [4,3,2,2]
+```
+```js
+输入: 
+nums = [9]
+输出: [1,0]
+解释: 
+数组表示的整数为9 ,9+1 = 10 ,所以返回[1,0]
+```
+
+- 思路
+不需要将数组转成整数再加1,然后再将结果转成数组,整数类型可能会超过最大整数,从最后一位开始加一,如果有进位,再往前进行进位操作.
+- 解答
+```java
+    public int[] plusOne(int[] digits) {
+        int length = digits.length;
+        int lastIndex = length - 1;
+        int lastNum = digits[lastIndex];
+        int plusOne = lastNum + 1;
+        if (plusOne < 10) {
+            digits[lastIndex] = plusOne;
+            return digits;
+        }
+
+        while (plusOne == 10 && lastIndex >= 0) {
+            digits[lastIndex] = 0;
+            lastIndex = lastIndex - 1;
+            if (lastIndex >= 0) {
+                plusOne = digits[lastIndex] + 1;
+                digits[lastIndex] = plusOne;
+            }
+        }
+        if (lastIndex == -1) {
+            int[] newDigits = new int[length + 1];
+            newDigits[0] = 1;
+            return newDigits;
+        } else {
+            return digits;
+        }
+
+    }
+```
+
+
