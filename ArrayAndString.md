@@ -97,7 +97,7 @@ ArrayList内部基于数组实现，初始化时可以指定大小，或者使�
 
 ```
 
-### 724寻找数组的中心索引
+### [724]寻找数组的中心索引
 - 问题
 给定一个整数类型的数组 nums，请编写一个能够返回数组“中心索引”的方法。
 
@@ -152,3 +152,58 @@ nums = [1, 2, 3]
     }
 
 ```
+
+### [747]至少是其他数字两倍的最大数
+- 问题
+给定一个整数类型的数组 nums，总有一个最大的数找到数组中最大的数，且最大数至少是其他数的两倍,如果这个数存在，返回数的索引，否在返回-1。
+- 用例
+```js
+输入: 
+nums = [3, 6, 1, 0]
+输出: 1
+解释:
+6 是最大的数，而且6大于等于其他数的两倍,
+6 == 3 *2 
+6 > 1 * 2 
+6 > 0 * 2
+6的索引是1，返回1。
+```
+
+```js
+输入: 
+nums = [1, 2, 3, 4]
+输出: -1
+解释: 
+4 是最大数，4小于3*2 ，不满足条件，返回-1
+```
+
+- 思路
+遍历一次，找到最大的和第二大的数据，判第二大的数的两倍是否大于最大的数
+- 解答
+```java
+    public int dominantIndex(int[] nums) {
+        int maxIndex = 0;
+        int maxNum = 0;
+        int secondMaxNum = 0;
+        int length = nums.length;
+        for (int i = 0; i < length; i++) {
+            int current = nums[i];
+            if (current >= maxNum) {
+                secondMaxNum = maxNum;
+                maxNum = current;
+                maxIndex = i;
+            } else {
+                if (current >= secondMaxNum) {
+                    secondMaxNum = current;
+                }
+            }
+        }
+
+        if (maxNum >= 2 *  secondMaxNum ) {
+            return maxIndex;
+        } else {
+            return -1;
+        }
+    }
+```
+
