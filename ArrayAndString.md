@@ -267,4 +267,73 @@ nums = [9]
     }
 ```
 
+### [498]对角线遍历
+- 问题
+给定一个m * n 的二维数据组 martix ,m 行，n列，返回下图遍历后的数组。
+![](https://github.com/erzhiqianyi/leecode/blob/master/image/diagonalOrder.png?raw=true)
+
+- 用例
+```js
+[
+ [ 1, 2, 3 ],
+ [ 4, 5, 6 ],
+ [ 7, 8, 9 ]
+]
+```
+输出 
+```
+[1,2,4,7,5,3,6,8,9]
+```
+
+- 思路
+遍历为层次遍历，遍历层数=横坐标+纵坐标，奇数层向下找对角线，偶数层向上找对角线，碰到边界，转向下一层。
+
+- 解答
+```java
+    public int[] findDiagonalOrder(int[][] matrix) {
+        if (null == matrix || matrix.length == 0) {
+            return new int[0];
+        }
+        int m = matrix.length;
+        int n = matrix[0].length;
+        int[] diagonalOrder = new int[m * n];
+        int x = 0;
+        int y = 0;
+        for (int i = 0; i < diagonalOrder.length; i++) {
+            diagonalOrder[i] = matrix[x][y];
+            System.out.println(x + " , " + y);
+            //遍历层次,奇数向下，偶数向上
+            if ((x + y) % 2 == 0) {
+                if (y == n - 1) {
+                    //右侧到达边界，转向下一层，准备向下遍历
+                    x++;
+                } else if (x == 0) {
+                    //上侧到达边界，转向下一层，准备向下遍历
+                    y++;
+                } else {
+                    //对角线，向上移动
+                    x--;
+                    y++;
+                }
+            } else {
+                if (x == m - 1) {
+                    //下侧到达边界，转向下一层，准备向上遍历
+                    y++;
+                } else if (y == 0) {
+                    //左侧到达边界，转向下一层，准备向上遍历
+                    x++;
+                } else {
+                    //对角线，向下移动
+                    x++;
+                    y--;
+                }
+
+            }
+        }
+        return diagonalOrder;
+    }
+```
+
+
+
 
