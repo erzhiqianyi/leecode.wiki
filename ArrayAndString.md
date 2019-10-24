@@ -335,5 +335,89 @@ nums = [9]
 ```
 
 
+### [54]螺旋矩阵
+- 问题
+给定一个m * n 的二维数据组 martix ,m 行，n列，返回螺旋遍历后的结果。
+
+- 用例
+```js
+[
+ [ 1, 2, 3 ],
+ [ 4, 5, 6 ],
+ [ 7, 8, 9 ]
+]
+```
+输出
+```js
+[1,2,3,6,9,8,7,4,5]
+```
+```js
+[
+  [1, 2, 3, 4],
+  [5, 6, 7, 8],
+  [9,10,11,12]
+]
+```
+```js
+[1,2,3,4,8,12,11,10,9,5,6,7]
+```
+- 思路
+遍历为层次遍历，每一圈的起点横纵坐标相等，横坐标等于圈数-1，遍历方向为左->下->右->上->下一圈。
+- 解答
+```java
+    public int[] spiralOrder(int[][] matrix) {
+        if (null == matrix || matrix.length == 0 ){
+            List<Integer> a
+                     =new ArrayList<Integer>();
+            return new int[0];
+        }
+        int m = matrix.length;
+
+        int n = matrix[0].length;
+        int length = m * n;
+        int[] spiralOrder = new int[length];
+        int x = 0;
+        int y = 0;
+        int floor = 1;
+        for (int i = 0; i < length; i++) {
+            spiralOrder[i] = matrix[x][y];
+            if (x == floor - 1 && y < n - floor) {
+                //左
+                y++;
+            } else if (x == floor - 1 && y == n - floor) {
+                //转折,向下
+                x++;
+            } else if (x < m - floor && y == n - floor) {
+                //下
+                x++;
+            } else if (x == m - floor && y == n - floor) {
+                //转折，向右
+                y--;
+            } else if (x == m - floor && y > floor - 1) {
+                //右
+                y--;
+            } else if (x == m - floor && y == floor - 1) {
+                //转折，向上
+                x--;
+            } else if (x > floor - 1 && y == floor - 1) {
+                if (x == floor && y == floor - 1) {
+                    //下一圈
+                    y++;
+                    floor++;
+                } else {
+                    //向上
+                    x--;
+                }
+            }
+        }
+        return spiralOrder;
+
+    }
+```
+
+
+
+
+
 
 
