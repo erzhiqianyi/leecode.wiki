@@ -6,7 +6,21 @@ LeetCode算法java实现。
 
 ##  Chapters
 ### [1. Array and String(数组和字符串)](ArrayAndString)
-
+- [数组](https://github.com/erzhiqianyi/leecode/wiki/ArrayAndString#%E6%95%B0%E7%BB%84)
+    - [数组简介](https://github.com/erzhiqianyi/leecode/wiki/ArrayAndString#%E6%95%B0%E7%BB%84%E7%AE%80%E4%BB%8B)
+    - [数组基本操作](https://github.com/erzhiqianyi/leecode/wiki/ArrayAndString#%E6%95%B0%E7%BB%84%E7%89%B9%E7%82%B9)
+    - [Arrays操作](https://github.com/erzhiqianyi/leecode/wiki/ArrayAndString#arrays%E6%93%8D%E4%BD%9C)
+    - [动态数组](#动态数组)
+    - [例题](#例题)
+        - [724寻找数组的中心索引](#724寻找数组的中心索引)
+        - [747至少是其他数字两倍的最大数](#747至少是其他数字两倍的最大数)
+        - [66加一](#66加一)
+        - [498对角线遍历](#498对角线遍历)
+        - [54螺旋矩阵](#54螺旋矩阵)
+        - [118杨辉三角](#118杨辉三角)
+- [字符串](#字符串)
+    - [字符串简介](#字符串简介)
+#
 ## Index 
 |编号|题目|难度|提交时间|解答|
 |--|--|--|--|--|
