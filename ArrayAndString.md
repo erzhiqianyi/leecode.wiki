@@ -415,6 +415,49 @@ nums = [9]
     }
 ```
 
+### [118]杨辉三角
+- 问题
+给定一个非负整数，生成对应的杨辉三角。
+![](https://github.com/erzhiqianyi/leecode/blob/master/image/PascalTriangleAnimated2.gif?raw=true)
+
+- 用例
+```js
+5
+```
+输出
+```js
+[
+     [1],
+    [1,1],
+   [1,2,1],
+  [1,3,3,1],
+ [1,4,6,4,1]
+]
+```
+- 思路
+根据动图可以得出每一行的第i个数=上一行的 (i-1) + 上一行的i,为避免重复从上一行取值,可以保存上一行的值。
+- 解法
+```java
+    public List<List<Integer>> generate(int numRows) {
+        List<List<Integer>> pascalTriangle = new ArrayList<>(numRows);
+        List<Integer> lastRow = null;
+        for (int i = 0; i < numRows; i++) {
+            List<Integer> row = new ArrayList<>(i + 1);
+            row.add(1);
+            for (int j = 1; j < i ; j++){
+                row.add(lastRow.get(j-1)+lastRow.get(j));
+            }
+            if (i != 0) {
+                row.add(1);
+            }
+            lastRow = row;
+            pascalTriangle.add(row);
+        }
+
+        return pascalTriangle;
+
+    }
+```
 
 
 
