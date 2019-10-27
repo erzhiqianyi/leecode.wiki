@@ -1,1 +1,2 @@
-- [1. Array and String(数组和字符串)](ArrayAndString)
+- [1. Array(数组)](Array)
+- [2. String(字符串)](String)
