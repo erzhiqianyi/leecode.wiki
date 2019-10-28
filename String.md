@@ -4,6 +4,7 @@
  - [StringBuilder和StringBuffer](#StringBuilder和StringBuffer)
  - [例题](#例题)
     - [二进制求和](#二进制求和)
+    - [实现字符串查找](#实现字符串查找)
 ###  字符串简介
 字符串实际上是一个 unicode 字符数组,字符串不可变。
 
@@ -143,4 +144,64 @@ StringBuilder 和 StringBuffer 都继承了 AbstractStringBuilder , StringBuffer
     }
 ```
 
+#### 实现字符串查找
+- 问题
+
+实现字符串查找功能
+
+- 用例
+```js
+输入: haystack = "hello", needle = "ll"
+输出: 2
+```
+
+```js
+输入: haystack = "hello", needle = "ll"
+输出: 2
+```
+
+
+- 思路
+
+参考 [kmp算法](https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8A%AA%E6%96%AF-%E8%8E%AB%E9%87%8C%E6%96%AF-%E6%99%AE%E6%8B%89%E7%89%B9%E7%AE%97%E6%B3%95)或java内置 ```indexOf```实现
+
+- 解法
+```java
+    public int strStr(String haystack, String needle) {
+        if (null == haystack || null == needle) {
+            return -1;
+        }
+        if (needle.length() == 0) {
+            return 0;
+        }
+
+        char[] target = needle.toCharArray();
+        char[] source = haystack.toCharArray();
+        char first = target[0];
+
+        int targetCount = target.length;
+        int max = source.length - target.length;
+        for (int i = 0; i <= max; i++) {
+            /* 查找第一个匹配的字符串 */
+            if (source[i] != first) {
+                while (++i <= max && source[i] != first) ;
+            }
+
+            /* 找到第一个后，查找剩下是否匹配 */
+            if (i <= max) {
+                int j = i + 1;
+                int end = j + targetCount - 1;
+                for (int k = 1; j < end && source[j]
+                        == target[k]; j++, k++)
+                    ;
+
+                if (j == end) {
+                    /* 匹配到整个字符串 */
+                    return i;
+                }
+            }
+        }
+        return -1;
+    }
+```
 
