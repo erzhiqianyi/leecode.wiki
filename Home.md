@@ -27,8 +27,10 @@ LeetCode算法java实现。
         - [实现字符串查找](String#实现字符串查找)
         - [查找最长公共前缀
 ](String#查找最长公共前缀)
-   
-## Index 
+        - [反转字符串](String#反转字符串)
+
+# Index 
+
 |编号|题目|难度|提交时间|解答|
 |--|--|--|--|--|
 |14|[Longest Common Prefix](https://leetcode-cn.com/problems/longest-common-prefix/)|简单|2019-10-29|[Longest Common Prefix](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/LongestCommonPrefix.java)|
@@ -37,6 +39,7 @@ LeetCode算法java实现。
 |66|[Plus One](https://leetcode-cn.com/problems/plus-one/)|简单|2019-10-18|[Plus One](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PlusOne.java)|
 |67|[Add Binary](https://leetcode-cn.com/problems/add-binary/)|简单|2019-10-27|[Add Binary](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/AddBinary.java)|
 |118|[Pascal's Triangle](https://leetcode-cn.com/problems/pascals-triangle/)|简单|2019-10-25|[Pascal's Triangle](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PascalTriangle.java)|
+|344|[Reverse String](https://leetcode-cn.com/problems/reverse-string/)|简单|2019-10-30|[Reverse String](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/ReverseString.java)|
 |498|[Diagonal Traverse](https://leetcode-cn.com/problems/diagonal-traverse/)|中等|2019-10-22|[FindDiagonalOrder](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/FindDiagonalOrder.java)|
 |724|[Find Pivot Index](https://leetcode-cn.com/problems/find-pivot-index)|简单|2019-10-17|[Pivot Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PivotIndex.java)|
 |747|[Largest Number At Least Twice of Others](https://leetcode-cn.com/problems/largest-number-at-least-twice-of-others/)|简单|2019-10-18|[Dominant Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/DominantIndex.java)|

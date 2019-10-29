@@ -6,6 +6,7 @@
     - [二进制求和](#二进制求和)
     - [实现字符串查找](#实现字符串查找)
     - [查找最长公共前缀](#查找最长公共前缀)
+    - [反转字符串](#反转字符串)
 ###  字符串简介
 字符串实际上是一个 unicode 字符数组,字符串不可变。
 
@@ -246,4 +247,45 @@ StringBuilder 和 StringBuffer 都继承了 AbstractStringBuilder , StringBuffer
         return prefix;
     }
 
+```
+
+#### 反转字符串
+- 问题
+
+反转字符串，字符串为字符数组形式，空间复杂度为 O(1)。所有输入都是 ascii 字符
+
+- 用例
+```js
+输入: ["h","e","l","l","o"]
+输出: ["o","l","l","e","h"]
+```
+
+```js
+输入: ["H","a","n","n","a","h"]
+输出: ["h","a","n","n","a","H"]
+```
+
+- 思路
+
+使用双指针，从两头开始遍历，交换元素，避免开辟额外空间
+- 解答
+```java
+    public void reverseString(char[] s) {
+        if (null == s || s.length == 0) {
+            return;
+        }
+        int i = 0;
+        int j = s.length - 1;
+        while (i < j) {
+            swap(s, i, j);
+            i++;
+            j--;
+        }
+    }
+
+    private void swap(char[] s, int i, int j) {
+        char temp = s[i];
+        s[i] = s[j];
+        s[j] = temp;
+    }
 ```
