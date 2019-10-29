@@ -25,10 +25,13 @@ LeetCode算法java实现。
    - [例题](String#例题)
         - [二进制求和](String#例题#二进制求和)
         - [实现字符串查找](String#实现字符串查找)
+        - [查找最长公共前缀
+](String#查找最长公共前缀)
    
 ## Index 
 |编号|题目|难度|提交时间|解答|
 |--|--|--|--|--|
+|14|[Longest Common Prefix](https://leetcode-cn.com/problems/longest-common-prefix/)|简单|2019-10-29|[Longest Common Prefix](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/LongestCommonPrefix.java)|
 |28|[Implement strStr()](https://leetcode-cn.com/problems/implement-strstr/)|简单|2019-10-28|[Implement strStr()](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/StrStr.java)|
 |54|[Spiral Matrix](https://leetcode-cn.com/problems/spiral-matrix/)|中等|2019-10-18|[Spiral Matrix](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/SpiralOrder.java)|
 |66|[Plus One](https://leetcode-cn.com/problems/plus-one/)|简单|2019-10-18|[Plus One](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PlusOne.java)|

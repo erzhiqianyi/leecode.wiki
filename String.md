@@ -5,6 +5,7 @@
  - [例题](#例题)
     - [二进制求和](#二进制求和)
     - [实现字符串查找](#实现字符串查找)
+    - [查找最长公共前缀](#查找最长公共前缀)
 ###  字符串简介
 字符串实际上是一个 unicode 字符数组,字符串不可变。
 
@@ -205,3 +206,44 @@ StringBuilder 和 StringBuffer 都继承了 AbstractStringBuilder , StringBuffer
     }
 ```
 
+#### 查找最长公共前缀
+- 问题
+
+查找一组字符串的最长公共前缀。如果没有公共前缀，返回""
+
+
+- 用例
+```js
+输入: ["flower","flow","flight"]
+输出: "fl"
+```
+
+```js
+输入: ["dog","racecar","car"] 
+输出: ""
+```
+
+- 思路
+
+参考 [leecode题解](https://leetcode-cn.com/problems/longest-common-prefix/solution/zui-chang-gong-gong-qian-zhui-by-leetcode/)
+
+- 解答
+```java
+    public String longestCommonPrefix(String[] strs) {
+        if (null == strs || strs.length == 0) {
+            return "";
+        }
+
+        String prefix = strs[0];
+        for (int i = 1; i < strs.length; i++) {
+            while (!strs[i].startsWith(prefix)) {
+                prefix = prefix.substring(0, prefix.length() - 1);
+                if (prefix.length() == 0) {
+                    return "";
+                }
+            }
+        }
+        return prefix;
+    }
+
+```
