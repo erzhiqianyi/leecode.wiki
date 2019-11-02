@@ -17,6 +17,8 @@ LeetCode算法java实现。
         - [66加一](Array#例题#66加一)
         - [498对角线遍历](Array#例题#498对角线遍历)
         - [54螺旋矩阵](Array#例题#54螺旋矩阵)
+        - [118杨辉三角](Array#118杨辉三角)
+        - [561数组拆分](Array#561数组拆分)
 
 ### [2. String字符串](String)
    - [字符串简介](String#字符串简介)
@@ -41,5 +43,6 @@ LeetCode算法java实现。
 |118|[Pascal's Triangle](https://leetcode-cn.com/problems/pascals-triangle/)|简单|2019-10-25|[Pascal's Triangle](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PascalTriangle.java)|
 |344|[Reverse String](https://leetcode-cn.com/problems/reverse-string/)|简单|2019-10-30|[Reverse String](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/ReverseString.java)|
 |498|[Diagonal Traverse](https://leetcode-cn.com/problems/diagonal-traverse/)|中等|2019-10-22|[FindDiagonalOrder](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/FindDiagonalOrder.java)|
+|561|[Array Partition I](https://leetcode-cn.com/problems/array-partition-i/)|简单|2019-11-02|[Array Partition I](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/ArrayPartitionOne.java)|
 |724|[Find Pivot Index](https://leetcode-cn.com/problems/find-pivot-index)|简单|2019-10-17|[Pivot Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PivotIndex.java)|
 |747|[Largest Number At Least Twice of Others](https://leetcode-cn.com/problems/largest-number-at-least-twice-of-others/)|简单|2019-10-18|[Dominant Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/DominantIndex.java)|
