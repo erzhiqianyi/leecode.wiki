@@ -19,6 +19,7 @@ LeetCode算法java实现。
         - [54螺旋矩阵](Array#例题#54螺旋矩阵)
         - [118杨辉三角](Array#118杨辉三角)
         - [561数组拆分](Array#561数组拆分)
+        - [167两数之和 II - 输入有序数组](Array#167两数之和II-输入有序数组)
 
 ### [2. String字符串](String)
    - [字符串简介](String#字符串简介)
@@ -41,6 +42,7 @@ LeetCode算法java实现。
 |66|[Plus One](https://leetcode-cn.com/problems/plus-one/)|简单|2019-10-18|[Plus One](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PlusOne.java)|
 |67|[Add Binary](https://leetcode-cn.com/problems/add-binary/)|简单|2019-10-27|[Add Binary](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/AddBinary.java)|
 |118|[Pascal's Triangle](https://leetcode-cn.com/problems/pascals-triangle/)|简单|2019-10-25|[Pascal's Triangle](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PascalTriangle.java)|
+|167|[Two Sum II - Input array is sorted](https://leetcode-cn.com/problems/two-sum-ii-input-array-is-sorted/)|简单|2019-11-02|[Two Sum II - Input array is sorted](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/TwoSum.java)|
 |344|[Reverse String](https://leetcode-cn.com/problems/reverse-string/)|简单|2019-10-30|[Reverse String](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/ReverseString.java)|
 |498|[Diagonal Traverse](https://leetcode-cn.com/problems/diagonal-traverse/)|中等|2019-10-22|[FindDiagonalOrder](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/FindDiagonalOrder.java)|
 |561|[Array Partition I](https://leetcode-cn.com/problems/array-partition-i/)|简单|2019-11-02|[Array Partition I](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/ArrayPartitionOne.java)|
