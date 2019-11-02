@@ -20,6 +20,7 @@ LeetCode算法java实现。
         - [118杨辉三角](Array#118杨辉三角)
         - [561数组拆分](Array#561数组拆分)
         - [167两数之和 II - 输入有序数组](Array#167两数之和II-输入有序数组)
+        - [27移除元素](Array#27移除元素)
 
 ### [2. String字符串](String)
    - [字符串简介](String#字符串简介)
@@ -36,6 +37,7 @@ LeetCode算法java实现。
 |编号|题目|难度|提交时间|解答|
 |--|--|--|--|--|
 |14|[Longest Common Prefix](https://leetcode-cn.com/problems/longest-common-prefix/)|简单|2019-10-29|[Longest Common Prefix](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/LongestCommonPrefix.java)|
+|27|[Remove Element](https://leetcode-cn.com/problems/remove-element/)|简单|2019-11-02|[Remove Element](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/RemoveElement.java)|
 |28|[Implement strStr()](https://leetcode-cn.com/problems/implement-strstr/)|简单|2019-10-28|[Implement strStr()](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/StrStr.java)|
 |54|[Spiral Matrix](https://leetcode-cn.com/problems/spiral-matrix/)|中等|2019-10-18|[Spiral Matrix](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/SpiralOrder.java)|
 |66|[Plus One](https://leetcode-cn.com/problems/plus-one/)|简单|2019-10-18|[Plus One](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PlusOne.java)|
