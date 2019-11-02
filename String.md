@@ -3,10 +3,10 @@
  - [字符串基本操作](#字符串基本操作)
  - [StringBuilder和StringBuffer](#StringBuilder和StringBuffer)
  - [例题](#例题)
-    - [二进制求和](#二进制求和)
-    - [实现字符串查找](#实现字符串查找)
-    - [查找最长公共前缀](#查找最长公共前缀)
-    - [反转字符串](#反转字符串)
+    - [67二进制求和](#67二进制求和)
+    - [28实现字符串查找](#28实现字符串查找)
+    - [14查找最长公共前缀](#14查找最长公共前缀)
+    - [344反转字符串](#344反转字符串)
 ###  字符串简介
 字符串实际上是一个 unicode 字符数组,字符串不可变。
 
@@ -89,7 +89,7 @@ StringBuilder 和 StringBuffer 都继承了 AbstractStringBuilder , StringBuffer
 ```
 
 ### 例题
-#### 二进制求和
+#### 67二进制求和
 - 问题
 
     给定两个二进制格式字符串，返回字符串之和，以二进制格式返回。
@@ -146,7 +146,7 @@ StringBuilder 和 StringBuffer 都继承了 AbstractStringBuilder , StringBuffer
     }
 ```
 
-#### 实现字符串查找
+#### 28实现字符串查找
 - 问题
 
 实现字符串查找功能
@@ -207,7 +207,7 @@ StringBuilder 和 StringBuffer 都继承了 AbstractStringBuilder , StringBuffer
     }
 ```
 
-#### 查找最长公共前缀
+#### 14查找最长公共前缀
 - 问题
 
 查找一组字符串的最长公共前缀。如果没有公共前缀，返回""
@@ -249,7 +249,7 @@ StringBuilder 和 StringBuffer 都继承了 AbstractStringBuilder , StringBuffer
 
 ```
 
-#### 反转字符串
+#### 344反转字符串
 - 问题
 
 反转字符串，字符串为字符数组形式，空间复杂度为 O(1)。所有输入都是 ascii 字符

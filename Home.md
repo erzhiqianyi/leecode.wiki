@@ -26,11 +26,10 @@ LeetCode算法java实现。
    - [字符串基本操作](String#字符串基本操作)
    - [StringBuilder和StringBuffer](String#StringBuilder和StringBuffer)
    - [例题](String#例题)
-        - [二进制求和](String#例题#二进制求和)
-        - [实现字符串查找](String#实现字符串查找)
-        - [查找最长公共前缀
-](String#查找最长公共前缀)
-        - [反转字符串](String#反转字符串)
+        - [67二进制求和](String#例题#67二进制求和)
+        - [28实现字符串查找](String#28实现字符串查找)
+        - [14查找最长公共前缀](String#14查找最长公共前缀)
+        - [344反转字符串](String#344反转字符串)
 
 # Index 
 
