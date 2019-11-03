@@ -21,6 +21,7 @@ LeetCode算法java实现。
         - [561数组拆分](Array#561数组拆分)
         - [167两数之和 II - 输入有序数组](Array#167两数之和II-输入有序数组)
         - [27移除元素](Array#27移除元素)
+        - [485最大连续1的个数](Array#485最大连续1的个数)
 
 ### [2. String字符串](String)
    - [字符串简介](String#字符串简介)
@@ -45,6 +46,7 @@ LeetCode算法java实现。
 |118|[Pascal's Triangle](https://leetcode-cn.com/problems/pascals-triangle/)|简单|2019-10-25|[Pascal's Triangle](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PascalTriangle.java)|
 |167|[Two Sum II - Input array is sorted](https://leetcode-cn.com/problems/two-sum-ii-input-array-is-sorted/)|简单|2019-11-02|[Two Sum II - Input array is sorted](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/TwoSum.java)|
 |344|[Reverse String](https://leetcode-cn.com/problems/reverse-string/)|简单|2019-10-30|[Reverse String](https://github.com/erzhiqianyi/leecode/blob/master/string/src/main/java/com/erzhiqianyi/leecode/string/ReverseString.java)|
+|485|[Max Consecutive Ones](https://leetcode-cn.com/problems/max-consecutive-ones/)|简单|2019-11-03|[Max Consecutive Ones](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/FindMaxConsecutiveOnes.java)|
 |498|[Diagonal Traverse](https://leetcode-cn.com/problems/diagonal-traverse/)|中等|2019-10-22|[FindDiagonalOrder](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/FindDiagonalOrder.java)|
 |561|[Array Partition I](https://leetcode-cn.com/problems/array-partition-i/)|简单|2019-11-02|[Array Partition I](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/ArrayPartitionOne.java)|
 |724|[Find Pivot Index](https://leetcode-cn.com/problems/find-pivot-index)|简单|2019-10-17|[Pivot Index](https://github.com/erzhiqianyi/leecode/blob/master/array/src/main/java/com/erzhiqianyi/leecode/array/PivotIndex.java)|
