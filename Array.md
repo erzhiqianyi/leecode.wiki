@@ -17,6 +17,8 @@
         - [27移除元素](#27移除元素)
         - [485最大连续1的个数](#485最大连续1的个数)
         - [209长度最小的子数组](#209长度最小的子数组)
+        - [189旋转数组](#189旋转数组)
+
         
 ## 数组
 ### 数组简介
@@ -664,3 +666,114 @@ nums = [9]
     }
 ```
 
+### 189旋转数组
+- 问题
+给定一个数组，将数组中的元素向右移动 k 个位置，其中 k 是非负数。 
+
+- 用例
+```js
+输入: [1,2,3,4,5,6,7] 和 k = 3
+输出: [5,6,7,1,2,3,4]
+解释:
+向右旋转 1 步: [7,1,2,3,4,5,6]
+向右旋转 2 步: [6,7,1,2,3,4,5]
+向右旋转 3 步: [5,6,7,1,2,3,4]
+
+输入: [-1,-100,3,99] 和 k = 2
+输出: [3,99,-1,-100]
+解释: 
+向右旋转 1 步: [99,-1,-100,3]
+向右旋转 2 步: [3,99,-1,-100]
+
+```
+
+尽可能想出更多的解决方案，至少有三种不同的方法可以解决这个问题。
+要求使用空间复杂度为 O(1) 的 原地 算法。
+
+- 思路
+[leecode题解](https://leetcode-cn.com/problems/rotate-array/solution/xuan-zhuan-shu-zu-by-leetcode/)
+
+####  暴力法
+旋转k次，每次将数组旋转一个元素。
+
+- 时间复杂度：O(n*k) 。每个元素都被移动 1 步（O(n) k次（O(k) 。
+- 空间复杂度：O(1),没有使用额外空间
+
+```java
+ public void rotate(int[] nums, int k) {
+
+        int temp, previous;
+        for (int i = 0; i < k; i++) {
+            previous = nums[nums.length - 1];
+            for (int j = 0; j < nums.length; j++) {
+                temp = nums[j];
+                nums[j] = previous;
+                previous = temp;
+            }
+        }
+}
+```
+
+#### 使用额外数组
+算出每一个元素的最终位置，使用新得数组，将元素放到对应位置。
+最终位置 =  (i + k ) % 数组长度
+
+- 时间复杂度： O(n) 。将数字放到新的数组中需要一遍遍历，另一边来把新数组的元素拷贝回原数组。
+- 空间复杂度： O(n)。另一个数组需要原数组长度的空间。
+
+```java
+    public void rotate(int[] nums, int k) {
+        int length = nums.length;
+        int target = 0;
+        int[] result = new int[length];
+        for (int i = 0; i < length; i++) {
+            target = (i + k) % length;
+            result[target] = nums[i];
+        }
+        for (int i = 0; i < length; i++) {
+            nums[i] = result[i];
+        }
+
+    }
+ 
+```
+
+#### 使用反转
+旋转数组 k 次， k%n 个尾部元素会被移动到头部，剩下的元素会被向后移动。
+首先将所有元素反转，然后旋转前k个元素，再反转后面 n - k个元素
+
+```js
+假设 n=7n=7 且 k=3k=3 。
+
+原始数组                  : 1 2 3 4 5 6 7
+反转所有数字后             : 7 6 5 4 3 2 1
+反转前 k 个数字后          : 5 6 7 4 3 2 1
+反转后 n-k 个数字后        : 5 6 7 1 2 3 4 --> 结果
+
+```
+- 时间复杂度：O(n) 。 n 个元素被反转了总共 3 次。
+- 空间复杂度：O(1) 。 没有使用额外的空间。
+
+#### 使用环状替换
+
+- 时间复杂度：O(n) 。 只遍历每个元素一次。
+- 空间复杂度：O(1) 。 没有使用额外的空间。
+```java
+ public void rotate(int[] nums, int k) {
+        k = k % nums.length;
+        int count = 0;
+        for (int start = 0; count < nums.length; start++) {
+            int current = start;
+            int prev = nums[start];
+            do {
+                int next = (current + k) % nums.length;
+                int temp = nums[next];
+                nums[next] = prev;
+                prev = temp;
+                current = next;
+                count++;
+            } while (start != current);
+        }
+    }
+
+```
