@@ -18,6 +18,7 @@
         - [485最大连续1的个数](#485最大连续1的个数)
         - [209长度最小的子数组](#209长度最小的子数组)
         - [189旋转数组](#189旋转数组)
+        - [119杨辉三角 II](119杨辉三角II)
 
         
 ## 数组
@@ -777,3 +778,36 @@ nums = [9]
     }
 
 ```
+
+### 119杨辉三角II
+- 问题
+给定一个非负索引 k，其中 k ≤ 33，返回杨辉三角的第 k 行。
+
+- 用例
+```js
+输入: 3
+输出: [1,3,3,1]
+```
+
+- 思路
+第k行第i个元素计算公式(i >= 1),第一个元素pre= 1,需要记录前一个元素的值
+```
+j = pre * ( k - i + 1) /i
+```
+
+- 解法
+```java
+    public List<Integer> getRow(int rowIndex) {
+        List<Integer> ans = new ArrayList<>();
+        long pre = 1;
+        ans.add(1);
+        int end = rowIndex;
+        for (int k = 1; k <= rowIndex; k++) {
+            long cur = pre * (rowIndex - k + 1) / k;
+            ans.add((int) cur);
+            pre = cur;
+        }
+        return ans;
+    }
+```
+
